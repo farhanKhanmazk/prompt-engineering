@@ -1,0 +1,20 @@
+[
+  {
+    "height": "178",
+    "weight": "82",
+    "goal": "Build lean muscle mass while maintaining body fat below 12%",
+    "restrictions": "Vegetarian (lacto-ovo), no shellfish"
+  },
+  {
+    "height": "165",
+    "weight": "58",
+    "goal": "Improve endurance for a half marathon in 10 weeks",
+    "restrictions": "Gluten-free due to celiac disease"
+  },
+  {
+    "height": "190",
+    "weight": "95",
+    "goal": "Lose 5 kg of body fat while preserving strength for powerlifting",
+    "restrictions": "Lactose intolerant, tree nut allergy"
+  }
+]
